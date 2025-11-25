@@ -39,7 +39,8 @@ Every post across all PDFs was formatted into the following columns:
 13.Remarks (if any)
 
 Work Done in the Project
-1..PDF-to-Excel Extraction
+
+1.PDF-to-Excel Extraction
  1. Each government PDF was carefully analyzed
  2. Relevant job information extracted manually and with AI support 
  3. Converted into structured rows following assignment rules
